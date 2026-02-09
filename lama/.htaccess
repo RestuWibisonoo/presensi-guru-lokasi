@@ -1,0 +1,33 @@
+# ----------------------------------------------------------------------
+# KONFIGURASI HTACCESS ASOFA NETWORK - SISTEM ABSENSI
+# ----------------------------------------------------------------------
+
+RewriteEngine On
+RewriteBase /
+
+# 1. Nonaktifkan Directory Browsing (Mencegah orang melihat daftar file di folder)
+Options -Indexes
+
+# 2. Sembunyikan Tanda Tangan Server (Apache/PHP Version)
+ServerSignature Off
+
+# 3. Proteksi File Sensitif (Mencegah akses langsung ke file koneksi atau config)
+<FilesMatch "^(koneksi\.php|config\.php|\.htaccess|error_log)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# 4. Alias Custom (Opsional - Agar URL terlihat lebih keren)
+# Contoh: mengetik /masuk akan membuka scan.php
+RewriteRule ^masuk$ scan.php [NC,L]
+RewriteRule ^keluar$ logout.php [NC,L]
+RewriteRule ^admin$ index.php [NC,L]
+
+# 5. Menghilangkan Ekstensi .php secara otomatis
+# Jadi scan.php bisa diakses melalui /scan
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# 6. Mencegah akses ke file .env atau file log jika ada
+RewriteRule ^\.env$ - [F,L]

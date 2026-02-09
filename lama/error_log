@@ -1,0 +1,501 @@
+[26-Nov-2025 18:20:36 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[26-Nov-2025 18:22:20 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[26-Nov-2025 18:28:27 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[26-Nov-2025 20:00:20 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 05:39:20 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 05:49:50 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 05:51:06 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 05:51:06 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 05:51:31 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 05:57:55 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 06:05:42 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 12
+[27-Nov-2025 06:05:42 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ehyjzktv/public_html/absensi_guru/jadwal.php:12
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/jadwal.php(12): mysqli_query(NULL, 'SELECT * FROM r...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 12
+[27-Nov-2025 06:05:44 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 12
+[27-Nov-2025 06:05:44 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ehyjzktv/public_html/absensi_guru/jadwal.php:12
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/jadwal.php(12): mysqli_query(NULL, 'SELECT * FROM r...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 12
+[27-Nov-2025 06:05:50 Asia/Jakarta] PHP Warning:  Undefined variable $conn in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 12
+[27-Nov-2025 06:05:50 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ehyjzktv/public_html/absensi_guru/jadwal.php:12
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/jadwal.php(12): mysqli_query(NULL, 'SELECT * FROM r...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 12
+[27-Nov-2025 06:06:36 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 06:07:25 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 06:07:58 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 06:07:58 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 06:08:11 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 06:08:38 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 06:08:38 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:42:59 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:46:22 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:47:33 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:47:45 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:54:09 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:54:24 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:56:37 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:57:39 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 08:57:39 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:58:22 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:58:39 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:58:42 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:59:03 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:59:10 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 08:59:55 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 08:59:55 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 09:00:21 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 09:00:21 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 09:00:50 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 09:00:50 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 13:18:45 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 13:19:34 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 13:19:34 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 16:45:24 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 16:46:11 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 16:46:11 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 16:50:44 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:17:39 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:18:52 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:18:56 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:18:57 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:42:32 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:42:55 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 22:42:55 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:47:52 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 22:48:15 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 22:48:15 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 23:06:43 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 23:07:09 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 23:07:09 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 23:08:05 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ehyjzktv_absen.absensi_guru' doesn't exist in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php:34
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php(34): mysqli_query(Object(mysqli), '\r\n        SELEC...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php on line 34
+[27-Nov-2025 23:08:35 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ehyjzktv_absen.absensi_guru' doesn't exist in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php:34
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php(34): mysqli_query(Object(mysqli), '\r\n        SELEC...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php on line 34
+[27-Nov-2025 23:09:05 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ehyjzktv_absen.absensi_guru' doesn't exist in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php:34
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php(34): mysqli_query(Object(mysqli), '\r\n        SELEC...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php on line 34
+[27-Nov-2025 23:09:35 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ehyjzktv_absen.absensi_guru' doesn't exist in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php:34
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php(34): mysqli_query(Object(mysqli), '\r\n        SELEC...')
+#1 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/auto_alpha.php on line 34
+[27-Nov-2025 23:15:25 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[27-Nov-2025 23:15:45 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[27-Nov-2025 23:15:45 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 06:04:24 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 06:05:06 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 06:05:06 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 14:56:30 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 14:57:09 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 14:57:09 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:29 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "QRcode" not found in /home/ehyjzktv/public_html/absensi_guru/qr_download.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/qr_download.php on line 19
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "QRcode" not found in /home/ehyjzktv/public_html/absensi_guru/qr_download.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/qr_download.php on line 19
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:03:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "QRcode" not found in /home/ehyjzktv/public_html/absensi_guru/qr_download.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/qr_download.php on line 19
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:05:01 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "QRcode" not found in /home/ehyjzktv/public_html/absensi_guru/qr_download.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/qr_download.php on line 20
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:05:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "QRcode" not found in /home/ehyjzktv/public_html/absensi_guru/qr_download.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/qr_download.php on line 20
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconst.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 32
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrconfig.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 33
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrtools.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 34
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrspec.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 35
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrimage.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 36
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrinput.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 37
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrbitstream.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 38
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrsplit.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 39
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrrscode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 40
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrmask.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 41
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 20:08:29 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrencode.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/phpqrcode/qrlib.php on line 42
+[28-Nov-2025 21:31:40 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 21:37:03 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 21:37:46 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 21:38:32 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 21:38:32 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 21:38:51 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 21:39:37 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 21:39:37 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 21:50:13 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:07:01 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:08:33 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:32:21 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:32:49 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 22:32:49 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:33:03 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 22:33:03 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:35:55 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:36:13 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[28-Nov-2025 22:36:13 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[28-Nov-2025 22:41:21 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:36:21 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:41:36 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:42:42 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:43:19 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[29-Nov-2025 07:43:19 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:46:49 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:47:36 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[29-Nov-2025 07:47:36 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 07:48:26 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[29-Nov-2025 07:48:26 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 08:09:11 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 08:09:35 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[29-Nov-2025 08:09:35 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 15:44:15 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 15:45:14 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 15:45:51 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 15:46:59 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 19:02:36 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[29-Nov-2025 19:03:37 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[29-Nov-2025 19:03:37 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[05-Dec-2025 07:51:01 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[05-Dec-2025 07:51:58 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 299
+[06-Dec-2025 00:31:13 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/koneksi.php:10
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/koneksi.php(10): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/index.php(2): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/koneksi.php on line 10
+[06-Dec-2025 00:31:15 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/koneksi.php:10
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/koneksi.php(10): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/index.php(2): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/koneksi.php on line 10
+[06-Dec-2025 00:31:18 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/koneksi.php:10
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/koneksi.php(10): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/index.php(2): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/koneksi.php on line 10
+[06-Dec-2025 00:33:08 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:10 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:13 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:15 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:16 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:17 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:18 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:19 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:22 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:28 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:29 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:31 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:32 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:33:32 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:34:01 Asia/Jakarta] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ehyjzktv/public_html/absensi_guru/config.php:27
+Stack trace:
+#0 /home/ehyjzktv/public_html/absensi_guru/config.php(27): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'absenguru')
+#1 /home/ehyjzktv/public_html/absensi_guru/scan.php(3): include('/home/ehyjzktv/...')
+#2 {main}
+  thrown in /home/ehyjzktv/public_html/absensi_guru/config.php on line 27
+[06-Dec-2025 00:37:55 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ehyjzktv/public_html/absensi_guru/koneksi.php on line 3
+[06-Dec-2025 00:42:42 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 00:58:59 Asia/Jakarta] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ehyjzktv/public_html/absensi_guru/koneksi.php on line 3
+[06-Dec-2025 01:00:23 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 01:00:49 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[06-Dec-2025 01:00:49 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 01:12:53 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 01:13:13 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[06-Dec-2025 01:13:13 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 01:13:57 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[06-Dec-2025 01:13:57 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 01:14:01 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 03:03:09 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 03:03:44 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[06-Dec-2025 03:03:44 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 03:04:45 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 03:04:48 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 386
+[06-Dec-2025 06:42:09 Asia/Jakarta] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:09 Asia/Jakarta] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:09 Asia/Jakarta] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:38 Asia/Jakarta] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:38 Asia/Jakarta] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:38 Asia/Jakarta] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:41 Asia/Jakarta] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:41 Asia/Jakarta] PHP Warning:  include(config.php): Failed to open stream: No such file or directory in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:42:41 Asia/Jakarta] PHP Warning:  include(): Failed opening 'config.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/ehyjzktv/public_html/absensi_guru/scan.php on line 3
+[06-Dec-2025 06:43:29 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 389
+[06-Dec-2025 06:43:47 Asia/Jakarta] PHP Warning:  Undefined variable $pesan_sukses in /home/ehyjzktv/public_html/absensi_guru/proses_jadwal.php on line 94
+[06-Dec-2025 06:43:47 Asia/Jakarta] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ehyjzktv/public_html/absensi_guru/jadwal.php on line 389

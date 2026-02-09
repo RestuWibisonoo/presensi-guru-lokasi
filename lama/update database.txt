@@ -1,0 +1,25 @@
+-- 1. Tambahkan role 'piket' ke tabel users (Jika role menggunakan ENUM)
+-- Jika role adalah VARCHAR, lewati langkah ini.
+ALTER TABLE users MODIFY role ENUM('admin', 'guru', 'piket') NOT NULL;
+
+-- 2. Tambahkan status baru di tabel absensi
+ALTER TABLE absensi MODIFY status ENUM('Hadir','Telat','Alpha','Izin','Sakit','Dinas Keluar','Ganti') NOT NULL;
+
+
+-- Tambah status baru di tabel absensi
+ALTER TABLE absensi MODIFY status ENUM('Hadir','Telat','Alpha','Izin','Sakit','Dinas Keluar','Ganti') NOT NULL;
+
+
+CREATE TABLE jadwal_piket (
+    id_piket INT PRIMARY KEY AUTO_INCREMENT,
+    id_guru INT NOT NULL,
+    hari ENUM('Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu', 'Minggu') NOT NULL,
+    FOREIGN KEY (id_guru) REFERENCES users(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS jadwal_piket (
+    id_piket INT PRIMARY KEY AUTO_INCREMENT,
+    id_guru INT NOT NULL,
+    hari ENUM('Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu', 'Minggu') NOT NULL,
+    FOREIGN KEY (id_guru) REFERENCES users(id) ON DELETE CASCADE
+);

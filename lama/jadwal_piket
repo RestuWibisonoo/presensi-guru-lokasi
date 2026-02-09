@@ -1,0 +1,6 @@
+CREATE TABLE jadwal_piket (
+    id_piket INT PRIMARY KEY AUTO_INCREMENT,
+    id_guru INT NOT NULL,
+    hari ENUM('Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu', 'Minggu') NOT NULL,
+    FOREIGN KEY (id_guru) REFERENCES users(id) ON DELETE CASCADE
+);

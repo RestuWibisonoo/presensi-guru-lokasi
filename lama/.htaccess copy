@@ -1,0 +1,10 @@
+# Matikan Directory Browsing (biar orang gak bisa lihat list file)
+Options -Indexes
+
+# Aktifkan Rewrite Engine
+RewriteEngine On
+
+# Jika file atau folder yang diakses tidak ada, arahkan ke index.php (Opsional)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
